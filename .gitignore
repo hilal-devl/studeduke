@@ -1,0 +1,41 @@
+# ── Node.js ──────────────────────────────────────────────
+server/node_modules/
+server/.env
+server/uploads/*
+!server/uploads/.gitkeep
+
+# ── Godot ─────────────────────────────────────────────────
+client/.godot/
+client/export/
+client/.mono/
+client/android/
+client/ios/
+*.import
+*.translation
+
+# ── Build outputs ─────────────────────────────────────────
+*.apk
+*.aab
+*.exe
+*.dmg
+*.app
+
+# ── OS ───────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ── IDE ───────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.user
+
+# ── Logs ─────────────────────────────────────────────────
+*.log
+logs/
+npm-debug.log*
+
+# ── Docker ───────────────────────────────────────────────
+.dockerignore

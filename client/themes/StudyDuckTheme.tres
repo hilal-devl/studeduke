@@ -1,0 +1,49 @@
+; StudyDuck UI Theme — Godot 4 .tres format
+; Cozy, soft, mobile-first design.
+; Apply via: Theme.set_default(preload("res://themes/StudyDuckTheme.tres"))
+
+[gd_resource type="Theme" format=3]
+
+[resource]
+
+; ── Fonts (override in editor with custom fonts) ──────────
+; default_font = null  ; Set to a rounded font like Nunito or Quicksand
+
+; ── Default font size ─────────────────────────────────────
+default_font_size = 15
+
+; ── Button ───────────────────────────────────────────────
+Button/colors/font_color         = Color(1, 1, 1, 1)
+Button/colors/font_hover_color   = Color(1, 1, 1, 1)
+Button/colors/font_pressed_color = Color(0.9, 0.9, 0.9, 1)
+Button/colors/font_focus_color   = Color(1, 1, 1, 1)
+Button/constants/outline_size    = 0
+
+; ── Label ─────────────────────────────────────────────────
+Label/colors/font_color          = Color(0.102, 0.102, 0.18, 1)
+
+; ── LineEdit ──────────────────────────────────────────────
+LineEdit/colors/font_color              = Color(0.102, 0.102, 0.18, 1)
+LineEdit/colors/font_placeholder_color  = Color(0.42, 0.447, 0.502, 1)
+LineEdit/colors/caret_color             = Color(0.424, 0.388, 1, 1)
+LineEdit/colors/selection_color         = Color(0.424, 0.388, 1, 0.4)
+LineEdit/constants/minimum_character_width = 4
+
+; ── ProgressBar ───────────────────────────────────────────
+ProgressBar/colors/font_color = Color(0, 0, 0, 0)
+
+; ── ScrollContainer ───────────────────────────────────────
+ScrollContainer/styles/panel = StyleBoxEmpty
+
+; ── Panel ─────────────────────────────────────────────────
+; (panels use CardStyle from UIHelper)
+
+; ── CheckBox ──────────────────────────────────────────────
+CheckBox/colors/font_color         = Color(0.102, 0.102, 0.18, 1)
+CheckBox/colors/font_hover_color   = Color(0.424, 0.388, 1, 1)
+
+; ── OptionButton ──────────────────────────────────────────
+OptionButton/colors/font_color     = Color(0.102, 0.102, 0.18, 1)
+
+; ── HSlider ───────────────────────────────────────────────
+HSlider/constants/grabber_offset   = 0

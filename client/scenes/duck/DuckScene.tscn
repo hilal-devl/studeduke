@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://lzoxa75739bd"]
+
+[ext_resource type="Script" path="res://scripts/duck/DuckScene.cs" id="1_DuckScene"]
+
+[node name="DuckScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_DuckScene")
